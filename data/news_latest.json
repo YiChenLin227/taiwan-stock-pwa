@@ -1,79 +1,79 @@
 {
-  "written_at": "2026-11-27T03:53:09Z",
+  "written_at": "2026-11-30T03:03:03Z",
   "status": "ok",
   "source": "anthropic_web_search",
   "yahoo_tw_news": [
     {
-      "title": "台股開盤漲逾百點！權值股撐盤、台積電漲15元 電子五哥卻臉綠",
-      "url": "https://news.tvbs.com.tw/money/4056775",
-      "date": "11-27",
-      "source": "TVBS"
+      "title": "台股選後首日大漲逾1300點 重返4萬點大關",
+      "url": "https://finance.ettoday.net/news/3280714",
+      "date": "11-30",
+      "source": "ETtoday"
     },
     {
-      "title": "美股休市台積電期貨上揚 台股拚緩步墊高",
-      "url": "https://money.udn.com/money/story/5607/9904948",
-      "date": "11-27",
+      "title": "外資狂賣卻沒撤出台股？金管會彭金隆揭持股比重未明顯變化",
+      "url": "https://money.udn.com/money/story/5613/9910131",
+      "date": "11-30",
       "source": "經濟日報"
     },
     {
-      "title": "外資11賣狂提款！國家隊砸240億 強勢護盤台積電",
-      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%8711%E8%B3%A3%E7%8B%82%E6%8F%90%E6%AC%BE-%E5%9C%8B%E5%AE%B6%E9%9A%8A%E7%A0%B8240%E5%84%84-%E5%BC%B7%E5%8B%A2%E8%AD%B7%E7%9B%A4%E5%8F%B0%E7%A9%8D%E9%9B%BB-110200020.html",
-      "date": "11-27",
-      "source": "Yahoo奇摩股市"
+      "title": "135萬張台積電外資倒貨 專家：非基本面轉差、是部位調整",
+      "url": "https://fnc.ebc.net.tw/fncnews/stock/223816",
+      "date": "11-30",
+      "source": "東森財經新聞"
     },
     {
-      "title": "專家看盤》台股進入內資當家行情？量縮觀望 盤勢關鍵一次看",
-      "url": "https://newtalk.tw/news/view/2026-11-27/1074001",
-      "date": "11-27",
-      "source": "新頭殼"
+      "title": "感恩節後美股強彈 費半勁揚近3%、台積電ADR漲逾2%",
+      "url": "https://www.setn.com/news/1946122",
+      "date": "11-28",
+      "source": "三立新聞網"
     },
     {
-      "title": "股市重挫難阻升息決心？ Fed傳聲筒揭華許兩難",
-      "url": "https://newtalk.tw/news/view/2026-11-27/1073991",
-      "date": "11-27",
-      "source": "新頭殼"
+      "title": "外資今年賣超台股近3.5兆元創紀錄 逾9成集中台積電與0050",
+      "url": "https://www.ctee.com.tw/news/20261129700529-430201",
+      "date": "11-29",
+      "source": "工商時報"
     }
   ],
   "industry_news": [
     {
-      "title": "獨家／AI供應鏈出貨添變數 KYC擴大已核准訂單也須「重審補件」",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776095_QZH1RAKD8GI9DF6PKZ7VU",
-      "date": "11-26",
+      "title": "NVIDIA東協出口陷不確定性 ASIC陣營目光鎖定台積產能",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776279_ASW17ZD88YJK8J8DJD5J7",
+      "date": "11-30",
       "source": "DIGITIMES"
     },
     {
-      "title": "美國收緊AI晶片出口管制 NVIDIA晶片銷售商急尋新客戶",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776138_NHE2WHJ42IN8KN9VWZJ10",
-      "date": "11-26",
-      "source": "DIGITIMES"
+      "title": "廣島工廠滿載生產 美光：2027年DRAM供需將更吃緊",
+      "url": "https://technews.tw/2026/11/30/micron-hiroshima-factory-full-production-dram-supply-demand-tighten-2027",
+      "date": "11-30",
+      "source": "科技新報"
     },
     {
-      "title": "DIGITIMES Today：黃仁勳回歸暫鬆口氣｜美國會三大AI晶片出口法案磨刀霍霍",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000775952_MA2LMYY748D6BQ3UDEUK2",
-      "date": "11-26",
-      "source": "DIGITIMES"
+      "title": "台積電宣布A14製程生態系就緒 0.9版PDK登場並攜手EDA廠完成驗證",
+      "url": "https://technews.tw/page/3/",
+      "date": "11-28",
+      "source": "科技新報"
     }
   ],
   "macro_events": [
     {
-      "title": "美國11月非農就業人數與失業率公布",
+      "title": "美國公布11月非農就業報告",
       "date": "2026-12-04",
       "source": "https://www.barits.com.tw/us-economic-data-calendar/"
     },
     {
-      "title": "FOMC十二月利率會議召開（至12/9，年內最後一次例會）",
+      "title": "FOMC為期兩天利率會議開議",
       "date": "2026-12-08",
-      "source": "https://www.barits.com.tw/fomc-meeting-schedule/"
+      "source": "https://www.odaily.news/zh-CN/post/5214151"
     },
     {
-      "title": "FOMC利率決議暨點陣圖公布（台灣時間凌晨3:00）",
-      "date": "2026-12-10",
-      "source": "https://www.gvm.com.tw/article/134128"
+      "title": "FOMC公布利率決議、點陣圖暨鮑爾記者會（台灣時間12/10凌晨）",
+      "date": "2026-12-09",
+      "source": "https://www.odaily.news/zh-CN/post/5214151"
     },
     {
-      "title": "美國11月CPI通膨數據公布（台灣時間晚間9:30）",
+      "title": "美國公布11月CPI消費者物價指數",
       "date": "2026-12-10",
-      "source": "https://www.barits.com.tw/cpi/"
+      "source": "https://www.barits.com.tw/us-economic-data-calendar/"
     }
   ]
 }
