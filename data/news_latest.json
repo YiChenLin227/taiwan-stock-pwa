@@ -1,89 +1,84 @@
 {
-  "written_at": "2026-12-01T10:18:26Z",
+  "written_at": "2026-12-02T17:08:06Z",
   "status": "ok",
   "source": "anthropic_web_search",
   "yahoo_tw_news": [
     {
-      "title": "台積電ADR大漲3.4%，美股四大指數全面收紅",
-      "url": "https://tw.stock.yahoo.com/quote/2330.TW/technical-analysis",
-      "date": "12-01",
-      "source": "Yahoo奇摩股市"
-    },
-    {
-      "title": "外資終止連10賣！台股重返月線，三大法人買超529億元",
-      "url": "https://udn.com/news/story/7251/9912975",
-      "date": "12-01",
+      "title": "台股開高走低收黑288點 三大法人轉賣超10.61億元",
+      "url": "https://udn.com/news/story/7251/9915825",
+      "date": "12-02",
       "source": "經濟日報"
     },
     {
-      "title": "走勢大脫鉤！費半狂飆2.74%，台指期夜盤逆勢下跌120點",
-      "url": "https://www.ftvnews.com.tw/news/detail/2026C01W0091",
-      "date": "12-01",
-      "source": "民視財經網"
+      "title": "台積電ADR收378.32美元大漲3.54% 折合台股2492.6元",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr1%E6%97%A5%E4%B8%8A%E6%BC%B212-95%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%853-54-%E6%8A%98%E5%8F%B0%E8%82%A12492-60%E5%85%83-220145468.html",
+      "date": "12-02",
+      "source": "Yahoo奇摩股市"
     },
     {
-      "title": "台股軋爆空頭！狂飆逾900點重返42K，黃仁勳赴國會聽證成焦點",
-      "url": "https://www.chinatimes.com/realtimenews/20261201001277-260410",
-      "date": "12-01",
-      "source": "中時"
-    },
-    {
-      "title": "早報：台股狂飆1,811點創史上第四大漲點，Fed 12月議息在即",
-      "url": "https://hao.cnyes.com/post/280898",
-      "date": "12-01",
+      "title": "外資調節記憶體及成熟製程族群 反手敲進台積電",
+      "url": "https://news.cnyes.com/news/id/6678321",
+      "date": "12-02",
       "source": "鉅亨網"
+    },
+    {
+      "title": "黃仁勳國會聽證 美股漲跌不一 台指期夜盤以盤待變",
+      "url": "https://udn.com/news/story/7251/9916473",
+      "date": "12-02",
+      "source": "經濟日報"
+    },
+    {
+      "title": "台指期夜盤反彈 本周關注三大消息（含FOMC利率決策）",
+      "url": "https://www.ctee.com.tw/news/20261202701553-430202",
+      "date": "12-02",
+      "source": "工商時報"
     }
   ],
   "industry_news": [
     {
-      "title": "30年規格首更新！台積電、ASML開發大型化光罩，拚2033年商用化",
-      "url": "https://technews.tw/",
-      "date": "12-01",
-      "source": "科技新報"
+      "title": "供應鏈以AI為核心重構「站隊站對」成決勝關鍵",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776599_90D6G0C18SAZ27LPW0F73",
+      "date": "12-02",
+      "source": "DIGITIMES"
     },
     {
-      "title": "廣島工廠滿載生產，美光：2027年DRAM供需更吃緊",
-      "url": "https://technews.tw/page/5/",
-      "date": "11-30",
-      "source": "科技新報/MoneyDJ"
+      "title": "AI晶片走向機櫃 NVIDIA系統化逼戰超微、Arm與高通",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776567_56N62VD95T2JMC832QCA2",
+      "date": "12-02",
+      "source": "DIGITIMES"
     },
     {
-      "title": "AI商機熱，韓11月出口翻倍、全年首度破兆美元",
-      "url": "https://tw.stock.yahoo.com/news/ai%E5%95%86%E6%A9%9F%E7%86%B1-%E9%9F%9311%E6%9C%88%E5%87%BA%E5%8F%A3%E7%BF%BB%E5%80%8D-%E5%85%A8%E5%B9%B4%E9%A6%96%E5%BA%A6%E7%A0%B4%E5%85%86%E7%BE%8E%E5%85%83-041700803.html",
-      "date": "12-01",
-      "source": "MoneyDJ"
+      "title": "AI旺 2027年全球半導體銷售額有望首破2兆美元",
+      "url": "https://technews.tw/2026/12/02/ai-boom-global-semiconductor-sales-exceed-2-trillion-first-time-2027/",
+      "date": "12-02",
+      "source": "科技新報(MoneyDJ)"
     }
   ],
   "macro_events": [
     {
-      "title": "美國JOLTS職缺報告公布",
-      "date": "2026-12-01",
-      "source": "https://fedratecalc.com/fomc-meeting-schedule/"
-    },
-    {
-      "title": "美國11月非農就業報告公布",
+      "title": "美國11月非農就業報告(NFP)公布",
       "date": "2026-12-04",
       "source": "https://www.barits.com.tw/us-economic-data-calendar/"
     },
     {
-      "title": "FOMC會議首日（12/8-9）",
-      "date": "2026-12-08",
-      "source": "https://www.smartcalendars.ai/en/feeds/fed-fomc-meeting-calendar"
-    },
-    {
-      "title": "FOMC利率決議公布暨經濟預測摘要(SEP)、鮑爾記者會",
+      "title": "FOMC 12月例會召開(12/8-9，美東時間)",
       "date": "2026-12-09",
-      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      "source": "https://www.mexc.com/zh-TW/learn/article/fomc-meeting-schedule-2026-every-fed-decision-date-dot-plot-release-and-what-to-expect/1"
     },
     {
-      "title": "美國11月CPI公布（台灣時間21:30）",
+      "title": "FOMC利率決議公布＋經濟預測摘要(SEP)及主席記者會(台灣時間凌晨3:00)",
+      "date": "2026-12-10",
+      "source": "https://www.barits.com.tw/us-economic-data-calendar/"
+    },
+    {
+      "title": "美國11月CPI公布(台灣時間21:30)",
       "date": "2026-12-10",
       "source": "https://www.barits.com.tw/cpi/"
     },
     {
-      "title": "美國11月PPI公布（台灣時間21:30）",
+      "title": "美國11月PPI公布",
       "date": "2026-12-15",
-      "source": "https://www.yuantatop.com/news-post/2026ppi/"
+      "source": "https://www.odaily.news/zh-CN/post/5214151"
     }
   ]
 }
