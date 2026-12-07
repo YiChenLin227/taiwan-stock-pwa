@@ -1,84 +1,74 @@
 {
-  "written_at": "2026-12-04T10:52:27Z",
+  "written_at": "2026-12-07T02:57:15Z",
   "status": "ok",
   "source": "anthropic_web_search",
   "yahoo_tw_news": [
     {
-      "title": "台股收低1,079點跌破41K 台積電下挫55元收盤",
-      "url": "https://udn.com/news/story/7251/9920224",
+      "title": "台股早盤重挫逾2000點失守4萬點，台積電盤中殺破4%",
+      "url": "https://ctinews.com/news/items/4OaZ6YQJa6",
+      "date": "12-07",
+      "source": "中時新聞網"
+    },
+    {
+      "title": "輝達風暴衝擊外資台積電持股，持股比率降至21年新低",
+      "url": "https://www.ctee.com.tw/news/20261204701738-430701",
       "date": "12-04",
+      "source": "工商時報"
+    },
+    {
+      "title": "台指期夜盤洗三溫暖！盤中震盪逾800點 終場小漲16點",
+      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A123%E5%B0%8F%E6%99%82%E4%BA%A4%E6%98%9312-6%E4%B8%8A%E8%B7%AF-%E9%87%91%E7%AE%A1%E6%9C%83-4%E5%AE%B6%E8%A4%87%E5%A7%94%E8%A8%97%E5%88%B8%E5%95%86%E6%90%B6%E9%A0%AD%E9%A6%99-14%E5%AE%B6%E9%99%B8%E7%BA%8C%E4%B8%8A%E7%B7%9A-130629693.html",
+      "date": "12-04",
+      "source": "Yahoo奇摩股市"
+    },
+    {
+      "title": "外資一直賣超台積電的原因找到了，分析師：可用兩方式買進",
+      "url": "https://udn.com/news/story/7251/9919954",
+      "date": "12-05",
+      "source": "聯合新聞網"
+    },
+    {
+      "title": "Fed 12月升息幾乎成定局，一次升多少、明年升不升無共識",
+      "url": "https://money.udn.com/money/story/5599/9923565",
+      "date": "12-07",
       "source": "經濟日報"
-    },
-    {
-      "title": "台積電早盤漲20元 台股上漲逾400點後翻黑",
-      "url": "https://news.cts.com.tw/cna/money/202612/202612043108313.html",
-      "date": "12-04",
-      "source": "中央社"
-    },
-    {
-      "title": "半導體、資安帶頭衝！美股費半收高破萬點 台指期夜盤漲239點",
-      "url": "https://finance.ettoday.net/news/3283169",
-      "date": "12-04",
-      "source": "ETtoday"
-    },
-    {
-      "title": "外資賣超412億 調節主動中信台灣收益逾12萬張居冠",
-      "url": "https://www.cna.com.tw/news/afe/202612040240.aspx",
-      "date": "12-04",
-      "source": "中央社"
-    },
-    {
-      "title": "市場在非農數據與FOMC會議前保持觀望 美股三大指數漲跌不一",
-      "url": "https://m.21jingji.com/article/20261204/herald/9caff048b015a7b4a58f84400f60883e.html",
-      "date": "12-04",
-      "source": "21世紀經濟報導"
     }
   ],
   "industry_news": [
     {
-      "title": "DIGITIMES Today：ASIC陣營強敵環伺 台廠迎實體AI三大考驗",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000776986_9LC8640H904PH353LN72U",
-      "date": "12-04",
+      "title": "日本半導體轉向AI全產業，實體AI、資料中心與邊緣運算不缺席",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776954_31OLQEQY45R7A95B7DW28",
+      "date": "12-07",
       "source": "DIGITIMES"
     },
     {
-      "title": "供電速度左右AI算力變現 台廠搶攻多元供電架構",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776660_YIU76YD15OM0GR1J19VW6",
+      "title": "DIGITIMES Today：ASIC陣營強敵環伺｜台廠迎實體AI三大考驗｜中國DRAM大廠入股ASIC業者",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776986_9LC8640H904PH353LN72U",
+      "date": "12-05",
+      "source": "DIGITIMES"
+    },
+    {
+      "title": "供應鏈5,000億美元投資，NVIDIA與台積、鴻海及緯創等串聯美國製造",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776730_MF76OMN44DANGPLPEA194",
       "date": "12-02",
       "source": "DIGITIMES"
-    },
-    {
-      "title": "台積資本支出上看900億美元！AI訂單看到2028年 受惠股來了",
-      "url": "https://newtalk.tw/news/view/2026-12-04/1075394",
-      "date": "12-04",
-      "source": "新頭殼"
     }
   ],
   "macro_events": [
     {
-      "title": "美國11月非農就業數據公布",
-      "date": "2026-12-04",
-      "source": "https://www.barits.com.tw/us-economic-data-calendar/"
-    },
-    {
-      "title": "FOMC十二月貨幣政策會議登場（為期兩天）",
-      "date": "2026-12-08",
-      "source": "https://www.odaily.news/zh-CN/post/5214151"
-    },
-    {
-      "title": "FOMC利率決議、點陣圖暨鮑爾記者會（台灣時間12/10凌晨公布）",
+      "title": "美國12月FOMC會議（利率決議＋點陣圖＋鮑爾記者會）",
       "date": "2026-12-09",
-      "source": "https://www.odaily.news/zh-CN/post/5214151"
+      "source": "https://news.marsbit.co/20261127150320306593.html"
     },
     {
-      "title": "美國11月CPI消費者物價指數公布",
+      "title": "美國11月CPI（消費者物價指數）公布",
       "date": "2026-12-10",
-      "source": "https://www.barits.com.tw/us-economic-data-calendar/"
+      "source": "https://news.marsbit.co/20261127150320306593.html"
     },
     {
-      "title": "美國11月PPI生產者物價指數公布",
+      "title": "美國11月PPI（生產者物價指數）公布",
       "date": "2026-12-15",
-      "source": "https://www.barits.com.tw/us-economic-data-calendar/"
+      "source": "https://automatedtrading.jp/column/us-economic-calendar-2026-12/"
     }
   ]
 }
