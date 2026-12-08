@@ -1,34 +1,34 @@
 {
-  "written_at": "2026-12-07T02:57:15Z",
+  "written_at": "2026-12-08T07:21:41Z",
   "status": "ok",
   "source": "anthropic_web_search",
   "yahoo_tw_news": [
     {
-      "title": "台股早盤重挫逾2000點失守4萬點，台積電盤中殺破4%",
-      "url": "https://ctinews.com/news/items/4OaZ6YQJa6",
+      "title": "台積電ADR挫跌近5% 台指期夜盤下跌377點",
+      "url": "https://udn.com/news/story/6811/9926201",
+      "date": "12-08",
+      "source": "經濟日報"
+    },
+    {
+      "title": "12月8日盤前／輝達內控議題干擾台股 指數維持區間震盪",
+      "url": "https://money.udn.com/money/story/5607/9926276",
+      "date": "12-08",
+      "source": "經濟日報"
+    },
+    {
+      "title": "快訊／台股收漲90點 台積電跌10元至2130",
+      "url": "https://finance.ettoday.net/news/3285326",
+      "date": "12-08",
+      "source": "ETtoday"
+    },
+    {
+      "title": "外資12月轉賣為買 台股單週淨買超10.9億美元",
+      "url": "https://newtalk.tw/news/view/2026-12-07/1075801",
       "date": "12-07",
-      "source": "中時新聞網"
+      "source": "新頭殼"
     },
     {
-      "title": "輝達風暴衝擊外資台積電持股，持股比率降至21年新低",
-      "url": "https://www.ctee.com.tw/news/20261204701738-430701",
-      "date": "12-04",
-      "source": "工商時報"
-    },
-    {
-      "title": "台指期夜盤洗三溫暖！盤中震盪逾800點 終場小漲16點",
-      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A123%E5%B0%8F%E6%99%82%E4%BA%A4%E6%98%9312-6%E4%B8%8A%E8%B7%AF-%E9%87%91%E7%AE%A1%E6%9C%83-4%E5%AE%B6%E8%A4%87%E5%A7%94%E8%A8%97%E5%88%B8%E5%95%86%E6%90%B6%E9%A0%AD%E9%A6%99-14%E5%AE%B6%E9%99%B8%E7%BA%8C%E4%B8%8A%E7%B7%9A-130629693.html",
-      "date": "12-04",
-      "source": "Yahoo奇摩股市"
-    },
-    {
-      "title": "外資一直賣超台積電的原因找到了，分析師：可用兩方式買進",
-      "url": "https://udn.com/news/story/7251/9919954",
-      "date": "12-05",
-      "source": "聯合新聞網"
-    },
-    {
-      "title": "Fed 12月升息幾乎成定局，一次升多少、明年升不升無共識",
+      "title": "Fed 12月升息幾乎成定局 一次升多少、明年升不升卻沒共識",
       "url": "https://money.udn.com/money/story/5599/9923565",
       "date": "12-07",
       "source": "經濟日報"
@@ -36,39 +36,39 @@
   ],
   "industry_news": [
     {
-      "title": "日本半導體轉向AI全產業，實體AI、資料中心與邊緣運算不缺席",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776954_31OLQEQY45R7A95B7DW28",
+      "title": "台灣AI供應鏈拉警報？輝達擴大伺服器出貨審查",
+      "url": "https://www.storm.mg/article/11188200",
+      "date": "12-06",
+      "source": "風傳媒"
+    },
+    {
+      "title": "DIGITIMES Today：老黃聽證透露5大變化",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777143_9OY0TZ8E5H70WS26MPREV",
       "date": "12-07",
       "source": "DIGITIMES"
     },
     {
-      "title": "DIGITIMES Today：ASIC陣營強敵環伺｜台廠迎實體AI三大考驗｜中國DRAM大廠入股ASIC業者",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776986_9LC8640H904PH353LN72U",
-      "date": "12-05",
-      "source": "DIGITIMES"
-    },
-    {
-      "title": "供應鏈5,000億美元投資，NVIDIA與台積、鴻海及緯創等串聯美國製造",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776730_MF76OMN44DANGPLPEA194",
-      "date": "12-02",
-      "source": "DIGITIMES"
+      "title": "輝達、台積電、OpenAI三件AI大事「兩壞球一好球」",
+      "url": "https://www.businesstoday.com.tw/article/category/183025/post/202612070006/",
+      "date": "12-07",
+      "source": "商業周刊"
     }
   ],
   "macro_events": [
     {
-      "title": "美國12月FOMC會議（利率決議＋點陣圖＋鮑爾記者會）",
-      "date": "2026-12-09",
-      "source": "https://news.marsbit.co/20261127150320306593.html"
-    },
-    {
-      "title": "美國11月CPI（消費者物價指數）公布",
+      "title": "FOMC 12月利率決議公布（台灣時間凌晨3時）暨鮑爾記者會",
       "date": "2026-12-10",
-      "source": "https://news.marsbit.co/20261127150320306593.html"
+      "source": "https://www.barits.com.tw/fomc-meeting-schedule/"
     },
     {
-      "title": "美國11月PPI（生產者物價指數）公布",
+      "title": "美國11月CPI公布（台灣時間21:30）",
+      "date": "2026-12-10",
+      "source": "https://www.barits.com.tw/cpi/"
+    },
+    {
+      "title": "美國11月PPI公布（台灣時間21:30）",
       "date": "2026-12-15",
-      "source": "https://automatedtrading.jp/column/us-economic-calendar-2026-12/"
+      "source": "https://www.barits.com.tw/us-economic-data-calendar/"
     }
   ]
 }
