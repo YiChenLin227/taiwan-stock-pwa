@@ -1,74 +1,84 @@
 {
-  "written_at": "2026-12-08T07:21:41Z",
+  "written_at": "2026-12-09T06:17:49Z",
   "status": "ok",
   "source": "anthropic_web_search",
   "yahoo_tw_news": [
     {
-      "title": "台積電ADR挫跌近5% 台指期夜盤下跌377點",
-      "url": "https://udn.com/news/story/6811/9926201",
+      "title": "台股早盤跌近400點 台積電最低2105元",
+      "url": "https://money.udn.com/money/story/5612/9928724",
+      "date": "12-09",
+      "source": "經濟日報"
+    },
+    {
+      "title": "台積電ADR跌0.93% 台股盤中殺至38,676點附近",
+      "url": "https://tw.stock.yahoo.com/quote/2330.TW/technical-analysis",
+      "date": "12-09",
+      "source": "Yahoo奇摩股市"
+    },
+    {
+      "title": "美股三大指數收紅 資金回流科技股 輝達連五跌 費半小幅收黑",
+      "url": "https://money.udn.com/money/story/123398/9928576",
       "date": "12-08",
       "source": "經濟日報"
     },
     {
-      "title": "12月8日盤前／輝達內控議題干擾台股 指數維持區間震盪",
-      "url": "https://money.udn.com/money/story/5607/9926276",
-      "date": "12-08",
-      "source": "經濟日報"
+      "title": "台指期夜盤跌101點 外資期現貨同步加空",
+      "url": "https://www.chinatimes.com/realtimenews/20261209001459-260410",
+      "date": "12-09",
+      "source": "工商時報(中時新聞網)"
     },
     {
-      "title": "快訊／台股收漲90點 台積電跌10元至2130",
-      "url": "https://finance.ettoday.net/news/3285326",
-      "date": "12-08",
-      "source": "ETtoday"
-    },
-    {
-      "title": "外資12月轉賣為買 台股單週淨買超10.9億美元",
-      "url": "https://newtalk.tw/news/view/2026-12-07/1075801",
-      "date": "12-07",
-      "source": "新頭殼"
-    },
-    {
-      "title": "Fed 12月升息幾乎成定局 一次升多少、明年升不升卻沒共識",
-      "url": "https://money.udn.com/money/story/5599/9923565",
-      "date": "12-07",
+      "title": "美媒：黃仁勳國會作證9不知難取信 台灣政府可能藉台積電出手施壓",
+      "url": "https://money.udn.com/money/story/5599/9928691",
+      "date": "12-09",
       "source": "經濟日報"
     }
   ],
   "industry_news": [
     {
-      "title": "台灣AI供應鏈拉警報？輝達擴大伺服器出貨審查",
-      "url": "https://www.storm.mg/article/11188200",
-      "date": "12-06",
-      "source": "風傳媒"
-    },
-    {
-      "title": "DIGITIMES Today：老黃聽證透露5大變化",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777143_9OY0TZ8E5H70WS26MPREV",
-      "date": "12-07",
+      "title": "評析：NVIDIA風波後 AI供應鏈看後市「三大變化」",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777264_J683KQS05LVQAR5IQSTVE",
+      "date": "12-08",
       "source": "DIGITIMES"
     },
     {
-      "title": "輝達、台積電、OpenAI三件AI大事「兩壞球一好球」",
-      "url": "https://www.businesstoday.com.tw/article/category/183025/post/202612070006/",
-      "date": "12-07",
-      "source": "商業周刊"
+      "title": "AI推升半導體材料戰略地位 李長榮提台日合作三策略",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777450_YOS308RT677KG9L6ILJO6",
+      "date": "12-08",
+      "source": "DIGITIMES"
+    },
+    {
+      "title": "DIGITIMES Today：AI轉運新規恐成新變數？黃仁勳證詞中的台廠角色",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000777303_FHH2FE2J10OHXE2673141",
+      "date": "12-08",
+      "source": "DIGITIMES"
     }
   ],
   "macro_events": [
     {
-      "title": "FOMC 12月利率決議公布（台灣時間凌晨3時）暨鮑爾記者會",
+      "title": "美國聯準會(Fed) FOMC 12月利率決議暨最新點陣圖公布",
       "date": "2026-12-10",
-      "source": "https://www.barits.com.tw/fomc-meeting-schedule/"
+      "source": "https://www.barits.com.tw/us-economic-data-calendar/"
     },
     {
-      "title": "美國11月CPI公布（台灣時間21:30）",
+      "title": "美國11月CPI消費者物價指數公布",
       "date": "2026-12-10",
       "source": "https://www.barits.com.tw/cpi/"
     },
     {
-      "title": "美國11月PPI公布（台灣時間21:30）",
+      "title": "美國11月PPI生產者物價指數公布",
       "date": "2026-12-15",
-      "source": "https://www.barits.com.tw/us-economic-data-calendar/"
+      "source": "https://www.yuantatop.com/news-post/2026ppi/"
+    },
+    {
+      "title": "美國11月零售銷售數據公布",
+      "date": "2026-12-16",
+      "source": "https://www.odaily.news/zh-CN/post/5214151"
+    },
+    {
+      "title": "美國11月PCE物價指數及第三季GDP確定值同步公布",
+      "date": "2026-12-23",
+      "source": "https://www.barits.com.tw/pce/"
     }
   ]
 }
