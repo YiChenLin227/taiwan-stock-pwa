@@ -1,82 +1,82 @@
 {
-  "written_at": "2026-12-09T06:17:49Z",
+  "written_at": "2026-12-10T10:04:31Z",
   "status": "ok",
   "source": "anthropic_web_search",
   "yahoo_tw_news": [
     {
-      "title": "台股早盤跌近400點 台積電最低2105元",
-      "url": "https://money.udn.com/money/story/5612/9928724",
-      "date": "12-09",
+      "title": "台積電小跌5元 台股收漲246點 39000點關卡得而復失",
+      "url": "https://money.udn.com/money/story/5607/9932046",
+      "date": "12-10",
       "source": "經濟日報"
     },
     {
-      "title": "台積電ADR跌0.93% 台股盤中殺至38,676點附近",
-      "url": "https://tw.stock.yahoo.com/quote/2330.TW/technical-analysis",
-      "date": "12-09",
-      "source": "Yahoo奇摩股市"
-    },
-    {
-      "title": "美股三大指數收紅 資金回流科技股 輝達連五跌 費半小幅收黑",
-      "url": "https://money.udn.com/money/story/123398/9928576",
-      "date": "12-08",
+      "title": "台股收盤上漲247點！聯發科飆5% 台積電、鴻海收黑",
+      "url": "https://udn.com/news/story/7251/9932019",
+      "date": "12-10",
       "source": "經濟日報"
     },
     {
-      "title": "台指期夜盤跌101點 外資期現貨同步加空",
-      "url": "https://www.chinatimes.com/realtimenews/20261209001459-260410",
-      "date": "12-09",
-      "source": "工商時報(中時新聞網)"
+      "title": "12月9日期交所夜盤行情 台指期夜盤收漲1071點",
+      "url": "https://money.udn.com/money/story/11112/9930986",
+      "date": "12-10",
+      "source": "經濟日報"
     },
     {
-      "title": "美媒：黃仁勳國會作證9不知難取信 台灣政府可能藉台積電出手施壓",
-      "url": "https://money.udn.com/money/story/5599/9928691",
-      "date": "12-09",
+      "title": "Fed決策／12月9日會議聲明全文 升息1碼至4%至4.25%",
+      "url": "https://udn.com/news/story/6811/9930991",
+      "date": "12-10",
       "source": "經濟日報"
+    },
+    {
+      "title": "外資單日賣超縮至83億元 追價意願低迷 累計近5日賣超逾1209億",
+      "url": "https://www.chinatimes.com/realtimenews/20261210003491-260410",
+      "date": "12-10",
+      "source": "中時財經"
     }
   ],
   "industry_news": [
     {
-      "title": "評析：NVIDIA風波後 AI供應鏈看後市「三大變化」",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777264_J683KQS05LVQAR5IQSTVE",
-      "date": "12-08",
+      "title": "AI資料中心搶食晶片產能 車廠砸重金鎖料防斷鏈",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777568_5ET6MQPZ5YGN319385RLV",
+      "date": "12-10",
       "source": "DIGITIMES"
     },
     {
-      "title": "AI推升半導體材料戰略地位 李長榮提台日合作三策略",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777450_YOS308RT677KG9L6ILJO6",
-      "date": "12-08",
+      "title": "PQC遷移政策踩油門 台系IP、安全晶片業者搶攻「四層商機」",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777548_J5U4640V5JYUFW7X007AH",
+      "date": "12-10",
       "source": "DIGITIMES"
     },
     {
-      "title": "DIGITIMES Today：AI轉運新規恐成新變數？黃仁勳證詞中的台廠角色",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000777303_FHH2FE2J10OHXE2673141",
-      "date": "12-08",
+      "title": "DIGITIMES Today：NB苦日子還沒到頭｜長鑫傳啟動HBM3E量產",
+      "url": "https://gb-www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777641_O4L54HFS5ILK700ZVVEYY",
+      "date": "12-10",
       "source": "DIGITIMES"
     }
   ],
   "macro_events": [
     {
-      "title": "美國聯準會(Fed) FOMC 12月利率決議暨最新點陣圖公布",
+      "title": "FOMC利率決議公布，升息1碼至4%～4.25%（已於台灣時間12/10凌晨公布）",
       "date": "2026-12-10",
-      "source": "https://www.barits.com.tw/us-economic-data-calendar/"
+      "source": "https://udn.com/news/story/6811/9930991"
     },
     {
       "title": "美國11月CPI消費者物價指數公布",
       "date": "2026-12-10",
-      "source": "https://www.barits.com.tw/cpi/"
+      "source": "https://www.barits.com.tw/us-economic-data-calendar/"
     },
     {
       "title": "美國11月PPI生產者物價指數公布",
       "date": "2026-12-15",
-      "source": "https://www.yuantatop.com/news-post/2026ppi/"
+      "source": "https://www.barits.com.tw/us-economic-data-calendar/"
     },
     {
-      "title": "美國11月零售銷售數據公布",
+      "title": "美國11月零售銷售與12月採購經理人指數（PMI）初值公布",
       "date": "2026-12-16",
-      "source": "https://www.odaily.news/zh-CN/post/5214151"
+      "source": "https://www.qinglan.org/us-economic-calendar-december-2026"
     },
     {
-      "title": "美國11月PCE物價指數及第三季GDP確定值同步公布",
+      "title": "美國11月PCE物價指數與第三季GDP終值公布",
       "date": "2026-12-23",
       "source": "https://www.barits.com.tw/pce/"
     }
