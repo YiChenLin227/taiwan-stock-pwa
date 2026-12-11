@@ -1,82 +1,72 @@
 {
-  "written_at": "2026-12-10T10:04:31Z",
+  "written_at": "2026-12-11T11:16:18Z",
   "status": "ok",
   "source": "anthropic_web_search",
   "yahoo_tw_news": [
     {
-      "title": "台積電小跌5元 台股收漲246點 39000點關卡得而復失",
-      "url": "https://money.udn.com/money/story/5607/9932046",
+      "title": "台股重摔2065.73點寫史上第6大跌點 台積電跌100元",
+      "url": "https://money.udn.com/money/story/5607/9934349",
+      "date": "12-11",
+      "source": "經濟日報"
+    },
+    {
+      "title": "美股｜Fed鷹聲迴盪、AI疑慮縈繞 道瓊崩1,586點 費半、台積電ADR挫近5%",
+      "url": "https://www.ctee.com.tw/news/20261211700392-430702",
+      "date": "12-11",
+      "source": "工商時報"
+    },
+    {
+      "title": "美國最新CPI數據出爐 台指期夜盤由紅翻黑",
+      "url": "https://udn.com/news/story/7255/9933094",
       "date": "12-10",
       "source": "經濟日報"
     },
     {
-      "title": "台股收盤上漲247點！聯發科飆5% 台積電、鴻海收黑",
-      "url": "https://udn.com/news/story/7251/9932019",
+      "title": "台指期 外資增持空單",
+      "url": "https://money.udn.com/money/story/11112/9932975",
       "date": "12-10",
       "source": "經濟日報"
     },
     {
-      "title": "12月9日期交所夜盤行情 台指期夜盤收漲1071點",
-      "url": "https://money.udn.com/money/story/11112/9930986",
+      "title": "AI投資疑慮、升息雙重夾擊！道瓊盤中狂瀉逾千點 台指期夜盤急殺",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5669520",
       "date": "12-10",
-      "source": "經濟日報"
-    },
-    {
-      "title": "Fed決策／12月9日會議聲明全文 升息1碼至4%至4.25%",
-      "url": "https://udn.com/news/story/6811/9930991",
-      "date": "12-10",
-      "source": "經濟日報"
-    },
-    {
-      "title": "外資單日賣超縮至83億元 追價意願低迷 累計近5日賣超逾1209億",
-      "url": "https://www.chinatimes.com/realtimenews/20261210003491-260410",
-      "date": "12-10",
-      "source": "中時財經"
+      "source": "自由時報"
     }
   ],
   "industry_news": [
     {
-      "title": "AI資料中心搶食晶片產能 車廠砸重金鎖料防斷鏈",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777568_5ET6MQPZ5YGN319385RLV",
-      "date": "12-10",
-      "source": "DIGITIMES"
-    },
-    {
-      "title": "PQC遷移政策踩油門 台系IP、安全晶片業者搶攻「四層商機」",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777548_J5U4640V5JYUFW7X007AH",
-      "date": "12-10",
+      "title": "東南亞震盪、日韓澳印大搶GPU 台AI供應鏈迎訂單也迎合規考驗",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777744_3HQ67TQR5TZH4939ZZSJR",
+      "date": "12-11",
       "source": "DIGITIMES"
     },
     {
       "title": "DIGITIMES Today：NB苦日子還沒到頭｜長鑫傳啟動HBM3E量產",
-      "url": "https://gb-www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777641_O4L54HFS5ILK700ZVVEYY",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777641_O4L54HFS5ILK700ZVVEYY",
       "date": "12-10",
       "source": "DIGITIMES"
+    },
+    {
+      "title": "《台股瞭望台》美股重挫費半跌 台積電ADR下挫等5則",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a30fd5e7-0bec-4abf-8a3c-f4909216cbb3",
+      "date": "12-11",
+      "source": "MoneyDJ"
     }
   ],
   "macro_events": [
     {
-      "title": "FOMC利率決議公布，升息1碼至4%～4.25%（已於台灣時間12/10凌晨公布）",
-      "date": "2026-12-10",
-      "source": "https://udn.com/news/story/6811/9930991"
-    },
-    {
-      "title": "美國11月CPI消費者物價指數公布",
-      "date": "2026-12-10",
-      "source": "https://www.barits.com.tw/us-economic-data-calendar/"
-    },
-    {
-      "title": "美國11月PPI生產者物價指數公布",
+      "title": "美國11月生產者物價指數(PPI)公布",
       "date": "2026-12-15",
       "source": "https://www.barits.com.tw/us-economic-data-calendar/"
     },
     {
-      "title": "美國11月零售銷售與12月採購經理人指數（PMI）初值公布",
+      "title": "美國11月零售銷售與12月PMI初值公布",
       "date": "2026-12-16",
-      "source": "https://www.qinglan.org/us-economic-calendar-december-2026"
+      "source": "https://www.barits.com.tw/us-economic-data-calendar/"
     },
     {
-      "title": "美國11月PCE物價指數與第三季GDP終值公布",
+      "title": "美國11月PCE物價指數與第3季GDP終值公布",
       "date": "2026-12-23",
       "source": "https://www.barits.com.tw/pce/"
     }
