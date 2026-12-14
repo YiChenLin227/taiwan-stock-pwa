@@ -1,74 +1,69 @@
 {
-  "written_at": "2026-12-11T11:16:18Z",
+  "written_at": "2026-12-14T09:46:33Z",
   "status": "ok",
   "source": "anthropic_web_search",
   "yahoo_tw_news": [
     {
-      "title": "台股重摔2065.73點寫史上第6大跌點 台積電跌100元",
-      "url": "https://money.udn.com/money/story/5607/9934349",
-      "date": "12-11",
+      "title": "台股開高走低收漲213點 外資終結連6賣、期貨淨空單降至9.19萬口",
+      "url": "https://newtalk.tw/news/view/2026-12-14/1076901",
+      "date": "12-14",
+      "source": "Newtalk"
+    },
+    {
+      "title": "守住37K！台股收漲213點 台積電收2050元",
+      "url": "https://news.pchome.com.tw/finance/nownews/20261214/index-79722689368611207003.html",
+      "date": "12-14",
+      "source": "NOWnews"
+    },
+    {
+      "title": "美股強彈、台指期夜盤大漲779點 週一有望反攻",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5671348",
+      "date": "12-13",
+      "source": "自由財經"
+    },
+    {
+      "title": "12月台股期指漲544點",
+      "url": "https://money.udn.com/money/story/11112/9939109",
+      "date": "12-14",
       "source": "經濟日報"
     },
     {
-      "title": "美股｜Fed鷹聲迴盪、AI疑慮縈繞 道瓊崩1,586點 費半、台積電ADR挫近5%",
-      "url": "https://www.ctee.com.tw/news/20261211700392-430702",
-      "date": "12-11",
-      "source": "工商時報"
-    },
-    {
-      "title": "美國最新CPI數據出爐 台指期夜盤由紅翻黑",
-      "url": "https://udn.com/news/story/7255/9933094",
-      "date": "12-10",
-      "source": "經濟日報"
-    },
-    {
-      "title": "台指期 外資增持空單",
-      "url": "https://money.udn.com/money/story/11112/9932975",
-      "date": "12-10",
-      "source": "經濟日報"
-    },
-    {
-      "title": "AI投資疑慮、升息雙重夾擊！道瓊盤中狂瀉逾千點 台指期夜盤急殺",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5669520",
-      "date": "12-10",
-      "source": "自由時報"
+      "title": "川普要求降息遭Fed沃勒無視！警告過早降息恐推高美債殖利率",
+      "url": "https://m.cnyes.com/news/cat/headline?exp=a%2Fid%2F6339222",
+      "date": "12-13",
+      "source": "鉅亨網"
     }
   ],
   "industry_news": [
     {
-      "title": "東南亞震盪、日韓澳印大搶GPU 台AI供應鏈迎訂單也迎合規考驗",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777744_3HQ67TQR5TZH4939ZZSJR",
-      "date": "12-11",
+      "title": "張忠謀點出台灣缺電疑慮 電力開發如何跟上？",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000778017_YKELDPRM2DP1DQ6BGJCA8",
+      "date": "12-14",
       "source": "DIGITIMES"
     },
     {
-      "title": "DIGITIMES Today：NB苦日子還沒到頭｜長鑫傳啟動HBM3E量產",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777641_O4L54HFS5ILK700ZVVEYY",
-      "date": "12-10",
+      "title": "美國8年封鎖反逼中國自主化？禁了AI半導體卻有量子在未來",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777890_0GZ9PS428CCC031M2DK0X",
+      "date": "12-14",
       "source": "DIGITIMES"
     },
     {
-      "title": "《台股瞭望台》美股重挫費半跌 台積電ADR下挫等5則",
-      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a30fd5e7-0bec-4abf-8a3c-f4909216cbb3",
-      "date": "12-11",
-      "source": "MoneyDJ"
+      "title": "台積電11月營收史上第二高 AI需求外溢成熟製程",
+      "url": "https://news.pchome.com.tw/pet/firenews/20261213/index-79713399027876341023.html",
+      "date": "12-13",
+      "source": "火報"
     }
   ],
   "macro_events": [
     {
-      "title": "美國11月生產者物價指數(PPI)公布",
+      "title": "美國11月PPI生產者物價指數公布",
       "date": "2026-12-15",
       "source": "https://www.barits.com.tw/us-economic-data-calendar/"
     },
     {
-      "title": "美國11月零售銷售與12月PMI初值公布",
-      "date": "2026-12-16",
-      "source": "https://www.barits.com.tw/us-economic-data-calendar/"
-    },
-    {
-      "title": "美國11月PCE物價指數與第3季GDP終值公布",
+      "title": "美國11月PCE物價指數及第三季GDP終值同步公布",
       "date": "2026-12-23",
-      "source": "https://www.barits.com.tw/pce/"
+      "source": "https://isnow.ai/zh/calendar/2026-12"
     }
   ]
 }
