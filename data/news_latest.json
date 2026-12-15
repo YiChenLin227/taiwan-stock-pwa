@@ -1,69 +1,84 @@
 {
-  "written_at": "2026-12-14T09:46:33Z",
+  "written_at": "2026-12-15T15:52:41Z",
   "status": "ok",
   "source": "anthropic_web_search",
   "yahoo_tw_news": [
     {
-      "title": "台股開高走低收漲213點 外資終結連6賣、期貨淨空單降至9.19萬口",
-      "url": "https://newtalk.tw/news/view/2026-12-14/1076901",
-      "date": "12-14",
-      "source": "Newtalk"
-    },
-    {
-      "title": "守住37K！台股收漲213點 台積電收2050元",
-      "url": "https://news.pchome.com.tw/finance/nownews/20261214/index-79722689368611207003.html",
-      "date": "12-14",
-      "source": "NOWnews"
-    },
-    {
-      "title": "美股強彈、台指期夜盤大漲779點 週一有望反攻",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5671348",
-      "date": "12-13",
-      "source": "自由財經"
-    },
-    {
-      "title": "12月台股期指漲544點",
-      "url": "https://money.udn.com/money/story/11112/9939109",
-      "date": "12-14",
+      "title": "台積電跌回1字頭！三大利空壓境 台股接下來該怎麼操作？",
+      "url": "https://udn.com/news/story/7251/9940745",
+      "date": "12-15",
       "source": "經濟日報"
     },
     {
-      "title": "川普要求降息遭Fed沃勒無視！警告過早降息恐推高美債殖利率",
-      "url": "https://m.cnyes.com/news/cat/headline?exp=a%2Fid%2F6339222",
-      "date": "12-13",
+      "title": "台指期15日下挫逾千點 夜盤反彈站回36K",
+      "url": "https://www.chinatimes.com/realtimenews/20261215004066-260410",
+      "date": "12-15",
+      "source": "工商時報"
+    },
+    {
+      "title": "〈台股盤後〉台積電跌50元退守2,000元 電金通殺大盤挫926點守3萬6",
+      "url": "https://news.cnyes.com/news/id/6694216",
+      "date": "12-15",
       "source": "鉅亨網"
+    },
+    {
+      "title": "投信砍213億比外資還兇！三大法人賣超298億 台股挫926點、緊盯3變數",
+      "url": "https://udn.com/news/story/7251/9941506",
+      "date": "12-15",
+      "source": "經濟日報"
+    },
+    {
+      "title": "美股「開高走低」道瓊重挫494點、台指期夜盤跌474點",
+      "url": "https://www.chinatimes.com/realtimenews/20261215000972-260410",
+      "date": "12-15",
+      "source": "工商時報"
     }
   ],
   "industry_news": [
     {
-      "title": "張忠謀點出台灣缺電疑慮 電力開發如何跟上？",
+      "title": "DIGITIMES Today：張忠謀點出台灣缺電疑慮 電力開發如何跟上？",
       "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000778017_YKELDPRM2DP1DQ6BGJCA8",
       "date": "12-14",
       "source": "DIGITIMES"
     },
     {
-      "title": "美國8年封鎖反逼中國自主化？禁了AI半導體卻有量子在未來",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777890_0GZ9PS428CCC031M2DK0X",
+      "title": "台韓新創合作延伸AI供應鏈 台廠搶進韓南韓算力與智慧製造商機",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777819_TS39GX8S0HGTO9L3FKO16",
       "date": "12-14",
       "source": "DIGITIMES"
     },
     {
-      "title": "台積電11月營收史上第二高 AI需求外溢成熟製程",
-      "url": "https://news.pchome.com.tw/pet/firenews/20261213/index-79713399027876341023.html",
-      "date": "12-13",
-      "source": "火報"
+      "title": "DIGITIMES Today：龍潭三期擴建的拼圖關鍵｜SK海力士為何相中馬來西亞？",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000778139_HKI2N0II2DW2F6L3ROKRE",
+      "date": "12-15",
+      "source": "DIGITIMES"
     }
   ],
   "macro_events": [
     {
       "title": "美國11月PPI生產者物價指數公布",
       "date": "2026-12-15",
-      "source": "https://www.barits.com.tw/us-economic-data-calendar/"
+      "source": "https://www.investing.com/news/stock-market-news/ppi-data-and-fed-speakers-headline-tuesdays-us-economic-calendar-93CH-5085758"
     },
     {
-      "title": "美國11月PCE物價指數及第三季GDP終值同步公布",
+      "title": "美國11月零售銷售、12月S&P全球製造業/服務業PMI初值公布",
+      "date": "2026-12-16",
+      "source": "https://hk.investing.com/news/stock-market-news/article-1803119"
+    },
+    {
+      "title": "美國初領失業金人數、11月新屋開工與建築許可、費城聯準會製造業指數公布",
+      "date": "2026-12-17",
+      "source": "https://hk.investing.com/news/stock-market-news/article-1803119"
+    },
+    {
+      "title": "密西根大學消費者信心指數終值公布",
+      "date": "2026-12-18",
+      "source": "https://metrohk.com.hk/%E8%B2%A1%E7%B6%93/%E7%BE%8E%E8%82%A1%E6%9C%AC%E5%91%A8%E8%81%9A%E7%84%A6PPI%E6%95%B8%E6%93%9A%E5%8F%8A%E5%A4%AE%E8%A1%8C%E8%AD%B0%E6%81%AF-67171f"
+    },
+    {
+      "title": "美國11月PCE物價指數與第三季GDP終值同步公布",
       "date": "2026-12-23",
-      "source": "https://isnow.ai/zh/calendar/2026-12"
+      "source": "https://www.odaily.news/zh-CN/post/5214151"
     }
   ]
 }
