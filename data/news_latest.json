@@ -1,79 +1,69 @@
 {
-  "written_at": "2026-12-16T09:40:02Z",
+  "written_at": "2026-12-17T01:59:29Z",
   "status": "ok",
   "source": "anthropic_web_search",
   "yahoo_tw_news": [
     {
-      "title": "台股開低走高震盪2099點 台積電領軍收漲764點",
-      "url": "https://money.udn.com/money/story/5607/9943836",
-      "date": "12-16",
+      "title": "台積電盤前2重訊！砸226億美元 德州建2奈米廠",
+      "url": "https://finance.ettoday.net/news/3290117",
+      "date": "12-17",
+      "source": "ETtoday"
+    },
+    {
+      "title": "費半狂飆5.99%點火！台股強彈逾1200點重返38K 台積電躍過5日線",
+      "url": "https://money.udn.com/money/story/5607/9945219",
+      "date": "12-17",
       "source": "經濟日報"
     },
     {
-      "title": "美股四大指數全倒！台指期夜盤續跌196點 今日大盤恐承壓",
-      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E5%9B%9B%E5%A4%A7%E6%8C%87%E6%95%B8%E5%85%A8%E5%80%92-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E7%BA%8C%E8%B7%8C196%E9%BB%9E-%E4%BB%8A%E6%97%A5%E5%A4%A7%E7%9B%A4%E6%81%90%E6%89%BF%E5%A3%93-001439492.html",
-      "date": "12-16",
-      "source": "Yahoo奇摩股市"
+      "title": "台股盤前／台指期夜盤漲935點 外資前一日淨空單近10萬口",
+      "url": "https://uanalyze.com.tw/articles/8448163951",
+      "date": "12-17",
+      "source": "優分析"
     },
     {
-      "title": "三大法人賣超台股298.42億元 外資賣超89.77億元",
-      "url": "https://tw.stock.yahoo.com/news/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B3%A3%E8%B6%85%E5%8F%B0%E8%82%A1298-42%E5%84%84%E5%85%83-070935450.html",
-      "date": "12-15",
-      "source": "Yahoo奇摩股市（中央社）"
+      "title": "台股大漲1200點！台積電勁揚60元 欣興亮燈、南亞噴8%",
+      "url": "https://fnc.ebc.net.tw/fncnews/stock/224873",
+      "date": "12-17",
+      "source": "東森財經新聞"
     },
     {
-      "title": "台積電德州選址確定早盤挫 台股跌逾千點失守35000點",
-      "url": "https://money.udn.com/money/story/5607/9942800",
+      "title": "美股道瓊指數週二重挫786點 回吐2026年全部漲幅",
+      "url": "https://news.pchome.com.tw/finance/sunmedia/20261216/index-79737586430177329003.html",
       "date": "12-16",
-      "source": "經濟日報"
-    },
-    {
-      "title": "台股12/16日盤前分析：外資買盤縮手、台積電盤中跌至1960元",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A112-16%E6%97%A5%E7%9B%A4%E5%89%8D%E5%88%86%E6%9E%90-161810075.html",
-      "date": "12-16",
-      "source": "Yahoo奇摩股市"
+      "source": "商傳媒"
     }
   ],
   "industry_news": [
     {
-      "title": "DIGITIMES Today：吳誠文駁斥AI泡沫論 台積電是最早受惠者",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000778288_POY1YA3A9EOX547Y4NGIW",
-      "date": "12-16",
+      "title": "AI從單點提效走向全域整合 台灣製造業鴨子划水加速布局",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778401_AIA5OJBJL13TQL2AVTQZQ",
+      "date": "12-17",
       "source": "DIGITIMES"
     },
     {
-      "title": "AI資料中心熱潮遇逆風 晶片管制、政策轉向與融資緊縮夾擊",
-      "url": "https://gb-www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777875_07F9QH1A673I0Q6OI4I96",
-      "date": "12-16",
+      "title": "AI供應鏈面臨估值修正 華城變壓器訂單仍排至2030年",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778392_5FL41ZVR8C08JK3TKDRA4",
+      "date": "12-17",
       "source": "DIGITIMES"
     },
     {
-      "title": "DIGITIMES Today：張忠謀點出台灣缺電疑慮 電力開發如何跟上AI半導體擴產",
-      "url": "https://gb-www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778017_YKELDPRM2DP1DQ6BGJCA8",
-      "date": "12-14",
+      "title": "科技1分鐘：台日簽署EFA 深化半導體、AI與量子合作",
+      "url": "https://gb-www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778465_TRB3V9WR7A0VEX4Q0F0DR",
+      "date": "12-17",
       "source": "DIGITIMES"
     }
   ],
   "macro_events": [
     {
-      "title": "美國公布11月零售銷售、工業產出及標普全球PMI初值",
-      "date": "2026-12-16",
-      "source": "https://www.orangenews.hk/finance/1496318/12%E6%9C%8816%E6%97%A5%E5%85%A8%E7%90%83%E8%B2%A1%E7%B6%93%E6%97%A5%E6%9B%86-%E5%A4%9A%E5%9C%8B%E5%85%AC%E4%BD%88%E9%80%9A%E8%84%B9-PMI%E5%8F%8A%E7%BE%8E%E9%9B%B6%E5%94%AE%E9%8A%B7%E5%94%AE%E7%AD%89%E9%97%9C%E9%8D%B5%E6%95%B8%E6%93%9A.shtml"
-    },
-    {
-      "title": "Fed理事鮑曼（Bowman）發表公開談話",
-      "date": "2026-12-16",
-      "source": "https://www.orangenews.hk/finance/1496318/12%E6%9C%8816%E6%97%A5%E5%85%A8%E7%90%83%E8%B2%A1%E7%B6%93%E6%97%A5%E6%9B%86-%E5%A4%9A%E5%9C%8B%E5%85%AC%E4%BD%88%E9%80%9A%E8%84%B9-PMI%E5%8F%8A%E7%BE%8E%E9%9B%B6%E5%94%AE%E9%8A%B7%E5%94%AE%E7%AD%89%E9%97%9C%E9%8D%B5%E6%95%B8%E6%93%9A.shtml"
-    },
-    {
-      "title": "美國11月核心PCE物價指數與個人所得支出公布",
+      "title": "美國11月個人消費支出物價指數(PCE)及第三季GDP終值公布",
       "date": "2026-12-23",
-      "source": "https://www.odaily.news/zh-CN/post/5214151"
+      "source": "https://isnow.ai/zh/calendar/2026-12"
     },
     {
-      "title": "美國2026年第三季GDP終值同步揭曉",
-      "date": "2026-12-23",
-      "source": "https://www.odaily.news/zh-CN/post/5214151"
+      "title": "聯準會公布12月FOMC會議紀要",
+      "date": "2026-12-30",
+      "source": "https://www.federalreserve.gov/monetarypolicy.htm"
     }
   ]
 }
