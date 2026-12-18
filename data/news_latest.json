@@ -1,69 +1,69 @@
 {
-  "written_at": "2026-12-17T01:59:29Z",
+  "written_at": "2026-12-18T01:06:18Z",
   "status": "ok",
   "source": "anthropic_web_search",
   "yahoo_tw_news": [
     {
-      "title": "台積電盤前2重訊！砸226億美元 德州建2奈米廠",
-      "url": "https://finance.ettoday.net/news/3290117",
+      "title": "台股大V轉外資竟買超不到1億元 外資連2賣台積電、倒貨3檔金融股",
+      "url": "https://news.cnyes.com/news/id/6695146",
       "date": "12-17",
-      "source": "ETtoday"
+      "source": "鉅亨網"
     },
     {
-      "title": "費半狂飆5.99%點火！台股強彈逾1200點重返38K 台積電躍過5日線",
-      "url": "https://money.udn.com/money/story/5607/9945219",
+      "title": "盤前指南針／四大指數齊揚 費半飆8.65% 台灣ADR收紅",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4f192c90-9aed-4259-adfa-855f4b47a3c8",
+      "date": "12-18",
+      "source": "MoneyDJ"
+    },
+    {
+      "title": "台股狂飆逾千點！半導體三雄領軍反攻 台積電赴美德州設廠226億美元",
+      "url": "https://money.udn.com/money/story/5607/9945374",
       "date": "12-17",
       "source": "經濟日報"
     },
     {
-      "title": "台股盤前／台指期夜盤漲935點 外資前一日淨空單近10萬口",
-      "url": "https://uanalyze.com.tw/articles/8448163951",
+      "title": "美股四大指數齊揚、台指期夜盤狂飆收復4萬點",
+      "url": "https://news.ebc.net.tw/news/business/586184",
       "date": "12-17",
-      "source": "優分析"
+      "source": "東森財經"
     },
     {
-      "title": "台股大漲1200點！台積電勁揚60元 欣興亮燈、南亞噴8%",
-      "url": "https://fnc.ebc.net.tw/fncnews/stock/224873",
-      "date": "12-17",
-      "source": "東森財經新聞"
-    },
-    {
-      "title": "美股道瓊指數週二重挫786點 回吐2026年全部漲幅",
-      "url": "https://news.pchome.com.tw/finance/sunmedia/20261216/index-79737586430177329003.html",
-      "date": "12-16",
-      "source": "商傳媒"
+      "title": "台積電ADR大漲7.1% 折合台股每股2365.23元",
+      "url": "https://news.pchome.com.tw/finance/cna_business/20261218/index-17975439979168422003.html",
+      "date": "12-18",
+      "source": "中央社"
     }
   ],
   "industry_news": [
     {
-      "title": "AI從單點提效走向全域整合 台灣製造業鴨子划水加速布局",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778401_AIA5OJBJL13TQL2AVTQZQ",
+      "title": "資策會MIC發布「2027 AI新賽局」 台廠迎多元商機也遇本土化挑戰",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778556_MF76NPEU48OF4P7OG6F3O",
       "date": "12-17",
       "source": "DIGITIMES"
     },
     {
-      "title": "AI供應鏈面臨估值修正 華城變壓器訂單仍排至2030年",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778392_5FL41ZVR8C08JK3TKDRA4",
+      "title": "AI供應鏈擴產分秒必爭 台日廠商掀舊廠房改造潮",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778513_A324DJUN2DI5DS2W9EUNP",
       "date": "12-17",
       "source": "DIGITIMES"
     },
     {
-      "title": "科技1分鐘：台日簽署EFA 深化半導體、AI與量子合作",
-      "url": "https://gb-www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778465_TRB3V9WR7A0VEX4Q0F0DR",
-      "date": "12-17",
+      "title": "臻鼎沈慶芳：AI客戶需求未放緩 美國管制對PCB影響有限",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778518_Y1V48ME22YSAD97IF824O",
+      "date": "12-18",
       "source": "DIGITIMES"
     }
   ],
   "macro_events": [
     {
-      "title": "美國11月個人消費支出物價指數(PCE)及第三季GDP終值公布",
+      "title": "美國11月PCE物價指數、第三季GDP終值、耐久財訂單、新屋銷售同步公布",
       "date": "2026-12-23",
-      "source": "https://isnow.ai/zh/calendar/2026-12"
+      "source": "https://getfirstprint.com/zh/calendar/2026-12"
     },
     {
-      "title": "聯準會公布12月FOMC會議紀要",
+      "title": "美國12月FOMC會議紀要公布",
       "date": "2026-12-30",
-      "source": "https://www.federalreserve.gov/monetarypolicy.htm"
+      "source": "https://getfirstprint.com/zh/calendar/2026-12"
     }
   ]
 }
