@@ -1,37 +1,37 @@
 {
-  "written_at": "2026-12-21T00:51:23Z",
+  "written_at": "2026-12-22T02:57:35Z",
   "status": "ok",
   "source": "anthropic_web_search",
   "yahoo_tw_news": [
     {
-      "title": "盤前／夜盤強彈842點重返月線 AI領軍挑戰4萬點關卡",
-      "url": "https://money.udn.com/money/story/5607/9952337",
-      "date": "12-21",
-      "source": "經濟日報"
-    },
-    {
-      "title": "台指期夜盤領先攻上月線，收在39571點",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E9%A0%98%E5%85%88%E6%94%BB%E4%B8%8A%E6%9C%88%E7%B7%9A-081606735.html",
-      "date": "12-20",
-      "source": "Yahoo奇摩股市"
-    },
-    {
-      "title": "台指期夜盤又飆842點！外資買超207億卻連4日增空單",
-      "url": "https://wantrich.chinatimes.com/news/20261219900039-420101",
-      "date": "12-19",
+      "title": "12/22盤前｜作帳行情添柴火 外資按讚台塑集團「這2檔」吸目光",
+      "url": "https://www.ctee.com.tw/news/20261222700408-430201",
+      "date": "12-22",
       "source": "工商時報"
     },
     {
-      "title": "本週操盤筆記：聖誕行情還會來嗎？全球股市12月跌逾2% 美核心PCE牽動Fed升息路徑",
-      "url": "https://news.cnyes.com/news/id/6698069",
-      "date": "12-20",
-      "source": "鉅亨網"
+      "title": "台股拚戰…亞系外資沒放假 專家：後市留意期貨淨空單水位及匯率走勢",
+      "url": "https://udn.com/news/story/7251/9954211",
+      "date": "12-22",
+      "source": "經濟日報"
     },
     {
-      "title": "半導體集團市值飆升！台積家族最搶鏡 聯發科、日月光、聯電名列前五",
-      "url": "https://udn.com/news/story/7251/9951853",
-      "date": "12-21",
-      "source": "經濟日報"
+      "title": "台股早盤跌逾500點 台積電跌35元",
+      "url": "https://www.cna.com.tw/news/afe/202612220026.aspx",
+      "date": "12-22",
+      "source": "中央社"
+    },
+    {
+      "title": "台股漲多拉回 開盤跌逾500點 聯發科下挫原因曝光",
+      "url": "https://www.chinatimes.com/realtimenews/20261222001363-260410",
+      "date": "12-22",
+      "source": "中時財經"
+    },
+    {
+      "title": "台積電盤中開低走低 黃仁勳致歉信與費半收跌牽動權值股",
+      "url": "https://tw.stock.yahoo.com/quote/2330.TW/technical-analysis",
+      "date": "12-22",
+      "source": "Yahoo奇摩股市"
     }
   ],
   "industry_news": [
@@ -42,28 +42,28 @@
       "source": "DIGITIMES"
     },
     {
-      "title": "2026車用晶片復甦背後：歐美日廠如何「抗AI」重塑東南亞供應鏈？",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778698_6N47BK7C88BV1D9KD3TQS",
-      "date": "12-21",
-      "source": "DIGITIMES"
+      "title": "AI旺 台灣主要IT廠營收暴增5成、創歷史次高",
+      "url": "https://technews.tw/2026/12/22/ai-boom-taiwan-it-manufacturers-revenue-surge-record-high",
+      "date": "12-22",
+      "source": "科技新報／MoneyDJ"
     },
     {
-      "title": "AI供應鏈擴產分秒必爭 台日廠商掀舊廠房改造潮",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778513_A324DJUN2DI5DS2W9EUNP",
-      "date": "12-17",
-      "source": "DIGITIMES"
+      "title": "《日股早盤》AI/半導體揚 日經漲754點；商社嗨",
+      "url": "https://www.ctee.com.tw/news/20261221700965-430702",
+      "date": "12-21",
+      "source": "MoneyDJ"
     }
   ],
   "macro_events": [
     {
-      "title": "美國11月PCE物價指數及第三季GDP終值公布",
+      "title": "美國11月PCE物價指數、第3季GDP確定值公布",
       "date": "2026-12-23",
-      "source": "https://isnow.ai/zh/calendar/2026-12"
+      "source": "https://www.barits.com.tw/us-economic-data-calendar/"
     },
     {
-      "title": "美國12月FOMC會議紀要公布",
-      "date": "2026-12-31",
-      "source": "https://isnow.ai/zh/calendar/2026-12"
+      "title": "Fed公布12月FOMC會議紀要",
+      "date": "2026-12-30",
+      "source": "https://www.forecastock.tw/article/josh-18d5b8dd-e48f-11f0-a2cb-23c2a783ee2c"
     }
   ]
 }
