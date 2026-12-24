@@ -1,79 +1,64 @@
 {
-  "written_at": "2026-12-23T01:53:38Z",
+  "written_at": "2026-12-24T02:05:43Z",
   "status": "ok",
   "source": "anthropic_web_search",
   "yahoo_tw_news": [
     {
-      "title": "台積電跌30元 台股早盤挫逾400點力守38200點",
-      "url": "https://money.udn.com/money/story/5612/9956961",
+      "title": "12月24日盤前／美中延長休戰送暖 輝達領漲費半 台股力拚年底四萬關卡",
+      "url": "https://money.udn.com/money/story/5607/9959341",
+      "date": "12-24",
+      "source": "經濟日報"
+    },
+    {
+      "title": "台積電ADR23日上漲2.76美元漲幅0.80% 折台股2315.73元",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr23%E6%97%A5%E4%B8%8A%E6%BC%B22-76%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%850-80-%E6%8A%98%E5%8F%B0%E8%82%A12315-73%E5%85%83-215131306.html",
+      "date": "12-24",
+      "source": "Yahoo奇摩股市"
+    },
+    {
+      "title": "美通過最嚴格晶片管制法案 台指期夜盤重挫逾700點",
+      "url": "https://udn.com/news/story/7255/9956349",
       "date": "12-23",
       "source": "經濟日報"
     },
     {
-      "title": "台股2原因跳水逾800點！台積電跌50元 AI高價股殺成一片",
-      "url": "https://www.chinatimes.com/realtimenews/20261223001430-260410",
+      "title": "外資買超台股103億元 加碼金控股調節主動ETF",
+      "url": "https://money.udn.com/money/story/5607/9958396",
+      "date": "12-23",
+      "source": "經濟日報"
+    },
+    {
+      "title": "暫甩通膨壓力 美股3大指數早盤走強 台指期夜盤飆600點",
+      "url": "https://www.chinatimes.com/realtimenews/20261223005158-260410",
       "date": "12-23",
       "source": "中時新聞網"
-    },
-    {
-      "title": "台積電ADR挫跌3% 台指期夜盤下跌334點",
-      "url": "https://money.udn.com/money/story/123398/9956801",
-      "date": "12-22",
-      "source": "經濟日報"
-    },
-    {
-      "title": "外資連2買後轉賣158億元 減碼主動式ETF",
-      "url": "https://news.cts.com.tw/cna/money/202612/202612223114780.html",
-      "date": "12-22",
-      "source": "中央社"
-    },
-    {
-      "title": "費半跌0.67% 投顧：台股聚焦量能與美通膨數據",
-      "url": "https://www.cna.com.tw/news/afe/202612220013.aspx",
-      "date": "12-22",
-      "source": "中央社"
     }
   ],
   "industry_news": [
     {
-      "title": "美國AI出口管制衝擊供應鏈 崇越估中國可能增加後段封裝投資",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779068_3L0LBDD3745MQ87Y6ISS6",
+      "title": "鈺創盧超群：美升級AI管制「短空長多」 DRAM缺貨看至2029年",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000779123_BZK0GJ0L3FXE952NQWN9T",
+      "date": "12-24",
+      "source": "DIGITIMES"
+    },
+    {
+      "title": "美國管制新規鎖定「晶片設計者」責任 台系ASIC業者定位成變數",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779082_DBHLW3N29K18DR1HYBX88",
       "date": "12-23",
       "source": "DIGITIMES"
     },
     {
-      "title": "4Q26全球電子產業供應鏈觀察：半導體投資涵蓋上下游 台積電帶動建廠投資",
-      "url": "https://www.digitimes.com.tw/research/report/?v=20261222-449",
-      "date": "12-22",
-      "source": "DIGITIMES"
-    },
-    {
-      "title": "2026車用晶片復甦背後：歐美日廠如何「抗AI」重塑東南亞供應鏈？",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778698_6N47BK7C88BV1D9KD3TQS",
-      "date": "12-21",
+      "title": "MATCH引反撲 中國半導體行業協會提議反制措施",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779143_CLM2M3BT3AKMX04JH9M3Z",
+      "date": "12-23",
       "source": "DIGITIMES"
     }
   ],
   "macro_events": [
     {
-      "title": "美國11月PCE物價指數、第3季GDP確定值公布",
-      "date": "2026-12-23",
-      "source": "https://www.barits.com.tw/us-economic-data-calendar/"
-    },
-    {
-      "title": "FOMC（12月9-10日會議）會議紀要公布",
+      "title": "Fed公布12月(12/8-9)FOMC會議紀要",
       "date": "2026-12-31",
-      "source": "https://isnow.ai/zh/calendar/2026-12"
-    },
-    {
-      "title": "美國12月ISM製造業PMI公布",
-      "date": "2027-01-04",
-      "source": "https://www.cmelitegroup.com/zh/knowledge-hub/ism-pmi-release-schedule/"
-    },
-    {
-      "title": "美國12月ISM非製造業(服務業)PMI公布",
-      "date": "2027-01-06",
-      "source": "https://www.cmelitegroup.com/zh/knowledge-hub/ism-pmi-release-schedule/"
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     }
   ]
 }
