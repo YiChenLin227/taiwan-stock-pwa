@@ -1,64 +1,84 @@
 {
-  "written_at": "2026-12-24T02:05:43Z",
+  "written_at": "2026-12-25T02:00:18Z",
   "status": "ok",
   "source": "anthropic_web_search",
   "yahoo_tw_news": [
     {
-      "title": "12月24日盤前／美中延長休戰送暖 輝達領漲費半 台股力拚年底四萬關卡",
-      "url": "https://money.udn.com/money/story/5607/9959341",
+      "title": "台股收復38K！終場大漲768點 台積電收2,120元漲2.66%",
+      "url": "https://www.chinatimes.com/realtimenews/20261224003010-260410",
+      "date": "12-24",
+      "source": "中時新聞網"
+    },
+    {
+      "title": "台股反彈 外資買超252.99億元 加碼華南金12萬張居冠",
+      "url": "https://udn.com/news/story/7251/9961011",
       "date": "12-24",
       "source": "經濟日報"
     },
     {
-      "title": "台積電ADR23日上漲2.76美元漲幅0.80% 折台股2315.73元",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr23%E6%97%A5%E4%B8%8A%E6%BC%B22-76%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%850-80-%E6%8A%98%E5%8F%B0%E8%82%A12315-73%E5%85%83-215131306.html",
-      "date": "12-24",
+      "title": "台積電ADR24日下跌0.5% 折合台股2,300.52元",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr24%E6%97%A5%E4%B8%8B%E8%B7%8C1-74%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%850-50-%E6%8A%98%E5%8F%B0%E8%82%A12300-52%E5%85%83-225607481.html",
+      "date": "12-25",
       "source": "Yahoo奇摩股市"
     },
     {
-      "title": "美通過最嚴格晶片管制法案 台指期夜盤重挫逾700點",
-      "url": "https://udn.com/news/story/7255/9956349",
-      "date": "12-23",
+      "title": "台指期夜盤收跌299點 收在37,988點 測試38K支撐",
+      "url": "https://money.udn.com/money/story/11112/9961540",
+      "date": "12-24",
       "source": "經濟日報"
     },
     {
-      "title": "外資買超台股103億元 加碼金控股調節主動ETF",
-      "url": "https://money.udn.com/money/story/5607/9958396",
-      "date": "12-23",
-      "source": "經濟日報"
-    },
-    {
-      "title": "暫甩通膨壓力 美股3大指數早盤走強 台指期夜盤飆600點",
-      "url": "https://www.chinatimes.com/realtimenews/20261223005158-260410",
-      "date": "12-23",
+      "title": "AI交易復甦 美股耶誕夜開盤走高 台指期夜盤止跌反彈",
+      "url": "https://www.chinatimes.com/realtimenews/20261224005140-260410",
+      "date": "12-24",
       "source": "中時新聞網"
     }
   ],
   "industry_news": [
     {
-      "title": "鈺創盧超群：美升級AI管制「短空長多」 DRAM缺貨看至2029年",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000779123_BZK0GJ0L3FXE952NQWN9T",
+      "title": "記憶體漲價衝擊出貨 北京手握三套反制劇本因應晶片戰",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000779259_DB31F3VI64CN0F8B8TDJI",
       "date": "12-24",
       "source": "DIGITIMES"
     },
     {
-      "title": "美國管制新規鎖定「晶片設計者」責任 台系ASIC業者定位成變數",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779082_DBHLW3N29K18DR1HYBX88",
-      "date": "12-23",
-      "source": "DIGITIMES"
+      "title": "AI出口管制升級 一圖看清台灣供應鏈機會與風險",
+      "url": "https://udn.com/news/story/7240/9960106",
+      "date": "12-24",
+      "source": "經濟日報"
     },
     {
-      "title": "MATCH引反撲 中國半導體行業協會提議反制措施",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779143_CLM2M3BT3AKMX04JH9M3Z",
-      "date": "12-23",
-      "source": "DIGITIMES"
+      "title": "美晶片管制添變數 機械業者：需求仍強、看好AI供應鏈發展",
+      "url": "https://news.cts.com.tw/cna/money/202612/202612243115664.html",
+      "date": "12-24",
+      "source": "中央社"
     }
   ],
   "macro_events": [
     {
-      "title": "Fed公布12月(12/8-9)FOMC會議紀要",
-      "date": "2026-12-31",
-      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      "title": "FOMC公布12月8-9日會議紀要",
+      "date": "2026-12-30",
+      "source": "https://www.federalreserve.gov/monetarypolicy.htm"
+    },
+    {
+      "title": "美國12月ISM製造業PMI公布",
+      "date": "2027-01-04",
+      "source": "https://www.cmelitegroup.com/zh/knowledge-hub/ism-pmi-release-schedule/"
+    },
+    {
+      "title": "美國12月ADP就業人數公布",
+      "date": "2027-01-06",
+      "source": "https://www.cmelitegroup.co.tt/zh/knowledge-hub/adp-jobs-report/"
+    },
+    {
+      "title": "美國12月ISM非製造業(服務業)PMI公布",
+      "date": "2027-01-06",
+      "source": "https://www.cmelitegroup.com/zh/knowledge-hub/ism-pmi-release-schedule/"
+    },
+    {
+      "title": "美國12月非農就業報告暨失業率公布",
+      "date": "2027-01-08",
+      "source": "https://jyforex.com/2027-financial-calendar/"
     }
   ]
 }
