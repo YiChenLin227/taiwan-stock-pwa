@@ -1,84 +1,74 @@
 {
-  "written_at": "2026-12-25T02:00:18Z",
+  "written_at": "2026-12-28T01:51:35Z",
   "status": "ok",
   "source": "anthropic_web_search",
   "yahoo_tw_news": [
     {
-      "title": "台股收復38K！終場大漲768點 台積電收2,120元漲2.66%",
-      "url": "https://www.chinatimes.com/realtimenews/20261224003010-260410",
-      "date": "12-24",
-      "source": "中時新聞網"
-    },
-    {
-      "title": "台股反彈 外資買超252.99億元 加碼華南金12萬張居冠",
-      "url": "https://udn.com/news/story/7251/9961011",
-      "date": "12-24",
+      "title": "美股多收高台指期夜盤跌 投顧：晶片管制添變數",
+      "url": "https://money.udn.com/money/story/5612/9964280",
+      "date": "12-27",
       "source": "經濟日報"
     },
     {
-      "title": "台積電ADR24日下跌0.5% 折合台股2,300.52元",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr24%E6%97%A5%E4%B8%8B%E8%B7%8C1-74%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%850-50-%E6%8A%98%E5%8F%B0%E8%82%A12300-52%E5%85%83-225607481.html",
-      "date": "12-25",
+      "title": "外資買超助攻台股重返38K 土洋對作下 封關行情能否續旺？",
+      "url": "https://www.chinatimes.com/realtimenews/20261227002442-260410",
+      "date": "12-27",
+      "source": "工商時報(中時電子報)"
+    },
+    {
+      "title": "台股連假前站回3萬8 外資加碼253億、三大法人買超246.59億元",
+      "url": "https://tw.stock.yahoo.com/news/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7%E8%B6%85%E5%8F%B0%E8%82%A1246-59%E5%84%84%E5%85%83-071414106.html",
+      "date": "12-24",
       "source": "Yahoo奇摩股市"
     },
     {
-      "title": "台指期夜盤收跌299點 收在37,988點 測試38K支撐",
-      "url": "https://money.udn.com/money/story/11112/9961540",
-      "date": "12-24",
-      "source": "經濟日報"
+      "title": "女股神出手了！12月兩度爆買台積電「狂掃近6萬股」",
+      "url": "https://ctinews.com/news/items/6BalMmlAxQ",
+      "date": "12-26",
+      "source": "中時新聞網"
     },
     {
-      "title": "AI交易復甦 美股耶誕夜開盤走高 台指期夜盤止跌反彈",
-      "url": "https://www.chinatimes.com/realtimenews/20261224005140-260410",
-      "date": "12-24",
-      "source": "中時新聞網"
+      "title": "AI晶片戰打翻天！輝達、博通搶破頭 外媒直指台積電是「通吃」最大贏家",
+      "url": "https://stock.ltn.com.tw/article/uzdakz4t3cy5",
+      "date": "12-25",
+      "source": "自由時報"
     }
   ],
   "industry_news": [
     {
-      "title": "記憶體漲價衝擊出貨 北京手握三套反制劇本因應晶片戰",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000779259_DB31F3VI64CN0F8B8TDJI",
-      "date": "12-24",
+      "title": "DIGITIMES Today：訂單到手不一定能出貨 供應鏈2027新課題",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779346_9G52O0875QDVCC5NTDWEP",
+      "date": "12-28",
       "source": "DIGITIMES"
     },
     {
-      "title": "AI出口管制升級 一圖看清台灣供應鏈機會與風險",
-      "url": "https://udn.com/news/story/7240/9960106",
-      "date": "12-24",
-      "source": "經濟日報"
+      "title": "AI儲能需求引爆LFP商機 南韓國產供應鏈成形",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779241_BBE1F4J15QNR5F0XBQ6E1",
+      "date": "12-28",
+      "source": "DIGITIMES"
     },
     {
-      "title": "美晶片管制添變數 機械業者：需求仍強、看好AI供應鏈發展",
-      "url": "https://news.cts.com.tw/cna/money/202612/202612243115664.html",
-      "date": "12-24",
-      "source": "中央社"
+      "title": "2027大預測：記憶體飆5倍後恐翻車？半導體大洗牌 誰是下一輪贏家",
+      "url": "https://www.ctee.com.tw/news/20261227700219-430503",
+      "date": "12-27",
+      "source": "工商時報"
     }
   ],
   "macro_events": [
     {
-      "title": "FOMC公布12月8-9日會議紀要",
-      "date": "2026-12-30",
-      "source": "https://www.federalreserve.gov/monetarypolicy.htm"
-    },
-    {
-      "title": "美國12月ISM製造業PMI公布",
-      "date": "2027-01-04",
-      "source": "https://www.cmelitegroup.com/zh/knowledge-hub/ism-pmi-release-schedule/"
-    },
-    {
-      "title": "美國12月ADP就業人數公布",
-      "date": "2027-01-06",
-      "source": "https://www.cmelitegroup.co.tt/zh/knowledge-hub/adp-jobs-report/"
-    },
-    {
-      "title": "美國12月ISM非製造業(服務業)PMI公布",
-      "date": "2027-01-06",
-      "source": "https://www.cmelitegroup.com/zh/knowledge-hub/ism-pmi-release-schedule/"
-    },
-    {
-      "title": "美國12月非農就業報告暨失業率公布",
+      "title": "美國12月非農就業報告公布",
       "date": "2027-01-08",
-      "source": "https://jyforex.com/2027-financial-calendar/"
+      "source": "https://vocus.cc/article/6b2c5236fd89780001de6538"
+    },
+    {
+      "title": "美國12月CPI(消費者物價指數)公布",
+      "date": "2027-01-13",
+      "source": "https://vocus.cc/article/6b2c04a6fd89780001ce0d1f"
+    },
+    {
+      "title": "美國12月PPI(生產者物價指數)公布",
+      "date": "2027-01-14",
+      "source": "https://vocus.cc/article/6b2d4ed1fd8978000121aa60"
     }
   ]
 }
