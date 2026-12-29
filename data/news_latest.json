@@ -1,74 +1,69 @@
 {
-  "written_at": "2026-12-28T01:51:35Z",
+  "written_at": "2026-12-29T04:04:49Z",
   "status": "ok",
   "source": "anthropic_web_search",
   "yahoo_tw_news": [
     {
-      "title": "美股多收高台指期夜盤跌 投顧：晶片管制添變數",
-      "url": "https://money.udn.com/money/story/5612/9964280",
-      "date": "12-27",
+      "title": "台股開高一度漲逾500點！台積電領軍五大權值股反攻 信驊觸及萬元關卡",
+      "url": "https://udn.com/news/story/7251/9967674",
+      "date": "12-29",
       "source": "經濟日報"
     },
     {
-      "title": "外資買超助攻台股重返38K 土洋對作下 封關行情能否續旺？",
-      "url": "https://www.chinatimes.com/realtimenews/20261227002442-260410",
-      "date": "12-27",
-      "source": "工商時報(中時電子報)"
+      "title": "盤前／國際地緣政治風險猶存 台股年底作帳選股不選市",
+      "url": "https://money.udn.com/money/story/5607/9967633",
+      "date": "12-29",
+      "source": "經濟日報"
     },
     {
-      "title": "台股連假前站回3萬8 外資加碼253億、三大法人買超246.59億元",
-      "url": "https://tw.stock.yahoo.com/news/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7%E8%B6%85%E5%8F%B0%E8%82%A1246-59%E5%84%84%E5%85%83-071414106.html",
-      "date": "12-24",
+      "title": "台積電ADR28日下跌0.08美元跌幅0.02% 折台股2299.16元",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr28%E6%97%A5%E4%B8%8B%E8%B7%8C0-08%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%850-02-%E6%8A%98%E5%8F%B0%E8%82%A12299-16%E5%85%83-214608538.html",
+      "date": "12-29",
       "source": "Yahoo奇摩股市"
     },
     {
-      "title": "女股神出手了！12月兩度爆買台積電「狂掃近6萬股」",
-      "url": "https://ctinews.com/news/items/6BalMmlAxQ",
-      "date": "12-26",
-      "source": "中時新聞網"
+      "title": "美國聯準會12月會議紀錄預期釋鷹浪",
+      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E8%81%AF%E6%BA%96%E6%9C%8312%E6%9C%88%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84%E9%A0%90%E6%9C%9F%E9%87%8B%E9%B7%B9%E6%B5%AA-082034194.html",
+      "date": "12-28",
+      "source": "Yahoo奇摩股市"
     },
     {
-      "title": "AI晶片戰打翻天！輝達、博通搶破頭 外媒直指台積電是「通吃」最大贏家",
-      "url": "https://stock.ltn.com.tw/article/uzdakz4t3cy5",
-      "date": "12-25",
-      "source": "自由時報"
+      "title": "《美債》緊盯Fed 12月會議紀錄 殖利率窄幅波動",
+      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%82%B5-%E7%B7%8A%E7%9B%AFfed-12%E6%9C%88%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84-%E6%AE%96%E5%88%A9%E7%8E%87%E7%AA%84%E5%B9%85%E6%B3%A2%E5%8B%95-230300976.html",
+      "date": "12-29",
+      "source": "MoneyDJ"
     }
   ],
   "industry_news": [
+    {
+      "title": "中國本土AI叢集邁向十萬卡規模 有效訓練與穩定性成課題",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779485_HCR5YSWT7QNQ706R55XXV",
+      "date": "12-29",
+      "source": "DIGITIMES"
+    },
+    {
+      "title": "DIGITIMES Today：台灣IC設計暫避管制新規暴風圈",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000779557_A394EPJY6B9DCY665NEZO",
+      "date": "12-29",
+      "source": "DIGITIMES"
+    },
     {
       "title": "DIGITIMES Today：訂單到手不一定能出貨 供應鏈2027新課題",
       "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779346_9G52O0875QDVCC5NTDWEP",
       "date": "12-28",
       "source": "DIGITIMES"
-    },
-    {
-      "title": "AI儲能需求引爆LFP商機 南韓國產供應鏈成形",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779241_BBE1F4J15QNR5F0XBQ6E1",
-      "date": "12-28",
-      "source": "DIGITIMES"
-    },
-    {
-      "title": "2027大預測：記憶體飆5倍後恐翻車？半導體大洗牌 誰是下一輪贏家",
-      "url": "https://www.ctee.com.tw/news/20261227700219-430503",
-      "date": "12-27",
-      "source": "工商時報"
     }
   ],
   "macro_events": [
     {
+      "title": "Fed公布12月FOMC會議紀要（12月8-9日會議）",
+      "date": "2026-12-31",
+      "source": "https://news.cnyes.com/news/id/6705661"
+    },
+    {
       "title": "美國12月非農就業報告公布",
       "date": "2027-01-08",
-      "source": "https://vocus.cc/article/6b2c5236fd89780001de6538"
-    },
-    {
-      "title": "美國12月CPI(消費者物價指數)公布",
-      "date": "2027-01-13",
-      "source": "https://vocus.cc/article/6b2c04a6fd89780001ce0d1f"
-    },
-    {
-      "title": "美國12月PPI(生產者物價指數)公布",
-      "date": "2027-01-14",
-      "source": "https://vocus.cc/article/6b2d4ed1fd8978000121aa60"
+      "source": "https://vocus.cc/article/6b316db4fd897800012c7d6d"
     }
   ]
 }

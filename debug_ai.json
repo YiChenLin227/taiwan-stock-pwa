@@ -1,7 +1,6 @@
 {
-  "status": "json_error",
-  "attempt": 3,
-  "error": "JSON 解析失敗（第3次）: Cannot extract valid JSON from response",
-  "raw_preview": "```json\n{\n  \"market_direction\": \"中性偏空\",\n  \"biggest_risk\": \"晶片管制疑慮升溫疊加大盤跌破MA20/MA60，籌碼面資料缺失使判斷難度提高，若外資轉為淨空單恐加速下殺。\",\n  \"open_range_low\": \"36900\",\n  \"open_range_high\": \"37350\",\n  \"key_support\": \"36000\",\n  \"key_resistance\": \"36800\",\n\n  \"taiex_ai\": \"加權指數重挫809點（-2.13%）收37231，跌破MA20（38829）及MA60（42472），RSI ",
-  "ts": "2026-12-28 01:57:53 UTC"
+  "status": "ok",
+  "attempt": 1,
+  "top_stocks_count": 5,
+  "ts": "2026-12-29 04:08:06 UTC"
 }
