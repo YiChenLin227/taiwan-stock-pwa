@@ -1,79 +1,74 @@
 {
-  "written_at": "2026-12-30T02:20:51Z",
+  "written_at": "2026-12-31T02:03:24Z",
   "status": "ok",
   "source": "anthropic_web_search",
   "yahoo_tw_news": [
     {
-      "title": "台積電ADR收盤跌1.6% 台指期下跌370點",
-      "url": "https://udn.com/news/story/6811/9969928",
-      "date": "12-30",
-      "source": "經濟日報"
-    },
-    {
-      "title": "台股早盤跌逾370點回測38400點 台積電跌10元",
-      "url": "https://money.udn.com/money/story/5607/9970060",
-      "date": "12-30",
-      "source": "經濟日報"
-    },
-    {
-      "title": "外資連4買加碼台股224億 買超ETF與電子股",
-      "url": "https://www.cna.com.tw/news/afe/202612290253.aspx",
-      "date": "12-29",
+      "title": "台股2026封關日早盤下跌逾500點 台積電走疲",
+      "url": "https://www.cna.com.tw/news/afe/202612310029.aspx",
+      "date": "12-31",
       "source": "中央社"
     },
     {
-      "title": "Fed會議紀錄週三登場，18名官員中8人料明年升息三次",
-      "url": "https://tw.stock.yahoo.com/news/fed%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84%E9%80%B1%E4%B8%89%E7%99%BB%E5%A0%B4-18%E5%90%8D%E5%AE%98%E5%93%A1%E4%B8%AD8%E4%BA%BA%E6%96%99%E6%98%8E%E5%B9%B4%E5%8D%87%E6%81%AF%E4%B8%89%E6%AC%A1-%E9%B7%B9%E6%B4%BE%E5%8B%95%E5%90%91%E5%8F%97%E7%9F%9A-232138572.html",
-      "date": "12-29",
+      "title": "台股早盤跌逾500點 台積電跌40元",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%97%A9%E7%9B%A4%E8%B7%8C%E9%80%BE500%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B7%8C40%E5%85%83-010435449.html",
+      "date": "12-31",
       "source": "Yahoo奇摩股市"
     },
     {
-      "title": "快訊》台指期夜盤翻黑 失守39K 美股4大指數全開黑",
-      "url": "https://www.chinatimes.com/realtimenews/20261229004726-260410",
-      "date": "12-29",
-      "source": "工商時報"
+      "title": "12月30日 期交所夜盤行情：台指期挫720點、道瓊期貨跌645點",
+      "url": "https://money.udn.com/money/story/11112/9972141",
+      "date": "12-30",
+      "source": "經濟日報"
+    },
+    {
+      "title": "外資賣超台股164億元終止連4買 減碼ETF金融股",
+      "url": "https://money.udn.com/money/story/5607/9971468",
+      "date": "12-30",
+      "source": "經濟日報"
+    },
+    {
+      "title": "聯準會有人喊「一次升2碼」台股封關日早盤殺逾550點 台積電跌40元",
+      "url": "https://www.chinatimes.com/realtimenews/20261231001444-260410",
+      "date": "12-31",
+      "source": "中國時報"
     }
   ],
   "industry_news": [
     {
-      "title": "切勿輕忽美國《出口管制現代化法案》對台灣受管制晶片供應鏈的影響",
-      "url": "https://technews.tw/",
-      "date": "12-29",
-      "source": "科技新報"
+      "title": "參與高科技供應鏈不到6% AI紅利SME看得到吃不到",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779709_3H76QKRC1LOU7U8JJFHU8",
+      "date": "12-31",
+      "source": "DIGITIMES"
     },
     {
-      "title": "2027年AI需求進入驗證期 瑞銀看多半導體短線反彈",
-      "url": "https://finance.technews.tw/2026/12/29/ai-demand-enters-validation-phase-in-2027",
-      "date": "12-29",
-      "source": "科技新報"
-    },
-    {
-      "title": "DIGITIMES Today：台灣IC設計暫避管制新規暴風圈",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000779557_A394EPJY6B9DCY665NEZO",
+      "title": "DIGITIMES Today：訂單到手不一定能出貨 供應鏈2027新課題",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779346_9G52O0875QDVCC5NTDWEP",
       "date": "12-29",
       "source": "DIGITIMES"
+    },
+    {
+      "title": "韓國狂撒AI算力！2027年將配發3.3萬顆GPU給企業 規模暴增3.7倍",
+      "url": "https://technews.tw/",
+      "date": "12-30",
+      "source": "科技新報"
     }
   ],
   "macro_events": [
     {
-      "title": "Fed公布12月FOMC會議紀要",
-      "date": "2026-12-31",
-      "source": "https://news.cnyes.com/news/id/6705661"
-    },
-    {
-      "title": "美國12月ADP就業報告（小非農）公布",
-      "date": "2027-01-06",
-      "source": "https://stock.treelazy.com/stock/calendar/us_adp"
-    },
-    {
-      "title": "美國12月非農就業報告與失業率公布",
+      "title": "美國12月非農就業報告與失業率（含年度基準數據）",
       "date": "2027-01-08",
       "source": "https://vocus.cc/article/6b2c5236fd89780001de6538"
     },
     {
-      "title": "美國12月CPI公布",
+      "title": "美國12月消費者物價指數（CPI）",
       "date": "2027-01-13",
-      "source": "https://www.barits.com.tw/us-economic-data-calendar/"
+      "source": "https://chuchu.tw/us-economic-calendar-2027"
+    },
+    {
+      "title": "美國12月生產者物價指數（PPI）",
+      "date": "2027-01-14",
+      "source": "https://chuchu.tw/us-economic-calendar-2027"
     }
   ]
 }
