@@ -1,37 +1,37 @@
 {
-  "written_at": "2026-12-31T02:03:24Z",
+  "written_at": "2027-01-01T02:20:09Z",
   "status": "ok",
   "source": "anthropic_web_search",
   "yahoo_tw_news": [
     {
-      "title": "台股2026封關日早盤下跌逾500點 台積電走疲",
-      "url": "https://www.cna.com.tw/news/afe/202612310029.aspx",
+      "title": "台股封關收跌240點 2026全年大漲9871點創歷年最大漲點紀錄",
+      "url": "https://udn.com/news/story/7251/9973157",
+      "date": "12-31",
+      "source": "經濟日報"
+    },
+    {
+      "title": "台積電2026年股價上漲600元 貢獻大盤4744點、市值增逾15兆元",
+      "url": "https://udn.com/news/story/7252/9973570",
       "date": "12-31",
       "source": "中央社"
     },
     {
-      "title": "台股早盤跌逾500點 台積電跌40元",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%97%A9%E7%9B%A4%E8%B7%8C%E9%80%BE500%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B7%8C40%E5%85%83-010435449.html",
+      "title": "美股收黑、台指期夜盤挫720點 法人：台股震盪築底",
+      "url": "https://www.cna.com.tw/news/afe/202612310020.aspx",
       "date": "12-31",
-      "source": "Yahoo奇摩股市"
+      "source": "中央社"
     },
     {
-      "title": "12月30日 期交所夜盤行情：台指期挫720點、道瓊期貨跌645點",
-      "url": "https://money.udn.com/money/story/11112/9972141",
-      "date": "12-30",
+      "title": "外資全年賣超台股3.5兆元創紀錄 台積電遭賣超逾125萬張居冠",
+      "url": "https://money.udn.com/money/story/5607/9973639",
+      "date": "12-31",
       "source": "經濟日報"
     },
     {
-      "title": "外資賣超台股164億元終止連4買 減碼ETF金融股",
-      "url": "https://money.udn.com/money/story/5607/9971468",
-      "date": "12-30",
-      "source": "經濟日報"
-    },
-    {
-      "title": "聯準會有人喊「一次升2碼」台股封關日早盤殺逾550點 台積電跌40元",
-      "url": "https://www.chinatimes.com/realtimenews/20261231001444-260410",
+      "title": "Fed 12月會議紀要偏鷹 華爾街示警2027年恐再升息",
+      "url": "https://www.worldjournal.com/wj/story/121208/9974436",
       "date": "12-31",
-      "source": "中國時報"
+      "source": "世界日報"
     }
   ],
   "industry_news": [
@@ -42,33 +42,37 @@
       "source": "DIGITIMES"
     },
     {
-      "title": "DIGITIMES Today：訂單到手不一定能出貨 供應鏈2027新課題",
-      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779346_9G52O0875QDVCC5NTDWEP",
-      "date": "12-29",
+      "title": "中國AI算力「退路」接連關閉 華為成主要依靠卻僧多粥少",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000779809_7W19FK18LBNRD5LK1MBO4",
+      "date": "12-31",
       "source": "DIGITIMES"
-    },
-    {
-      "title": "韓國狂撒AI算力！2027年將配發3.3萬顆GPU給企業 規模暴增3.7倍",
-      "url": "https://technews.tw/",
-      "date": "12-30",
-      "source": "科技新報"
     }
   ],
   "macro_events": [
     {
-      "title": "美國12月非農就業報告與失業率（含年度基準數據）",
+      "title": "ADP非農就業人數變化（2026年12月）",
+      "date": "2027-01-06",
+      "source": "https://www.sinotrade.com.tw/richclub/calendar/2027%E5%B9%B41%E6%9C%88%E5%8F%B0%E7%BE%8E%E8%82%A1%E8%A1%8C%E4%BA%8B%E6%9B%86-%E8%81%AF%E6%BA%96%E6%9C%83%E5%86%8D%E5%8D%87%E6%81%AF%E6%A9%9F%E7%8E%87%E9%A3%8685--%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%B3%95%E8%AA%AA%E7%99%BB%E5%A0%B4-EPS%E7%A0%B4%E7%99%BE%E5%85%83-%E9%9D%9E%E8%BE%B2-CPI-%E7%BE%8E%E8%82%A1%E8%B2%A1%E5%A0%B1-%E9%96%8B%E5%B9%B4%E8%A1%8C%E6%83%85%E9%97%9C%E9%8D%B5%E4%B8%80%E6%AC%A1%E7%9C%8B--695712208b0ba516660d6128"
+    },
+    {
+      "title": "美國非農就業人數與失業率（2026年12月）",
       "date": "2027-01-08",
-      "source": "https://vocus.cc/article/6b2c5236fd89780001de6538"
+      "source": "https://www.sinotrade.com.tw/richclub/calendar/2027%E5%B9%B41%E6%9C%88%E5%8F%B0%E7%BE%8E%E8%82%A1%E8%A1%8C%E4%BA%8B%E6%9B%86-%E8%81%AF%E6%BA%96%E6%9C%83%E5%86%8D%E5%8D%87%E6%81%AF%E6%A9%9F%E7%8E%87%E9%A3%8685--%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%B3%95%E8%AA%AA%E7%99%BB%E5%A0%B4-EPS%E7%A0%B4%E7%99%BE%E5%85%83-%E9%9D%9E%E8%BE%B2-CPI-%E7%BE%8E%E8%82%A1%E8%B2%A1%E5%A0%B1-%E9%96%8B%E5%B9%B4%E8%A1%8C%E6%83%85%E9%97%9C%E9%8D%B5%E4%B8%80%E6%AC%A1%E7%9C%8B--695712208b0ba516660d6128"
     },
     {
-      "title": "美國12月消費者物價指數（CPI）",
+      "title": "美國消費者物價指數CPI與核心CPI（2026年12月）",
       "date": "2027-01-13",
-      "source": "https://chuchu.tw/us-economic-calendar-2027"
+      "source": "https://www.sinotrade.com.tw/richclub/calendar/2027%E5%B9%B41%E6%9C%88%E5%8F%B0%E7%BE%8E%E8%82%A1%E8%A1%8C%E4%BA%8B%E6%9B%86-%E8%81%AF%E6%BA%96%E6%9C%83%E5%86%8D%E5%8D%87%E6%81%AF%E6%A9%9F%E7%8E%87%E9%A3%8685--%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%B3%95%E8%AA%AA%E7%99%BB%E5%A0%B4-EPS%E7%A0%B4%E7%99%BE%E5%85%83-%E9%9D%9E%E8%BE%B2-CPI-%E7%BE%8E%E8%82%A1%E8%B2%A1%E5%A0%B1-%E9%96%8B%E5%B9%B4%E8%A1%8C%E6%83%85%E9%97%9C%E9%8D%B5%E4%B8%80%E6%AC%A1%E7%9C%8B--695712208b0ba516660d6128"
     },
     {
-      "title": "美國12月生產者物價指數（PPI）",
+      "title": "美國生產者物價指數PPI（2026年12月）",
       "date": "2027-01-14",
-      "source": "https://chuchu.tw/us-economic-calendar-2027"
+      "source": "https://www.sinotrade.com.tw/richclub/calendar/2027%E5%B9%B41%E6%9C%88%E5%8F%B0%E7%BE%8E%E8%82%A1%E8%A1%8C%E4%BA%8B%E6%9B%86-%E8%81%AF%E6%BA%96%E6%9C%83%E5%86%8D%E5%8D%87%E6%81%AF%E6%A9%9F%E7%8E%87%E9%A3%8685--%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%B3%95%E8%AA%AA%E7%99%BB%E5%A0%B4-EPS%E7%A0%B4%E7%99%BE%E5%85%83-%E9%9D%9E%E8%BE%B2-CPI-%E7%BE%8E%E8%82%A1%E8%B2%A1%E5%A0%B1-%E9%96%8B%E5%B9%B4%E8%A1%8C%E6%83%85%E9%97%9C%E9%8D%B5%E4%B8%80%E6%AC%A1%E7%9C%8B--695712208b0ba516660d6128"
+    },
+    {
+      "title": "美國零售銷售（2026年12月）",
+      "date": "2027-01-15",
+      "source": "https://jyforex.com/2027-financial-calendar/"
     }
   ]
 }
